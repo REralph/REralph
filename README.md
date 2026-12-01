@@ -1,7 +1,7 @@
 # Hi, I'm Ralph 👋
 
 I build practical software for problems I run into myself: a phone and PC organiser app that syncs over
-encrypted Wi-Fi, computer-vision automation for video editing, YouTube channel tooling on Google's APIs, and a
+encrypted Wi-Fi, an Android shift planner that reads my work rota, computer-vision automation for video editing, YouTube channel tooling on Google's APIs, and a
 Firefox extension that helps me stay focused while studying. I care about software that is reliable, tested and
 clearly documented.
 
@@ -12,7 +12,8 @@ clearly documented.
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[Mimi desktop](https://github.com/REralph/mimi-desktop)** | Windows companion to my Android organiser app: calendar, habits, tasks, gym log and a Gmail job-application tracker, synced from the phone over encrypted Wi-Fi. 833 automated tests. **[Try the demo](https://github.com/REralph/mimi-desktop/releases/latest)** | Kotlin · Compose Desktop · Gmail API · OAuth 2.0 |
+| **[Mimi desktop](https://github.com/REralph/mimi-desktop)** | Windows companion to my Android organiser app: calendar, habits, tasks, gym log and a Gmail job-application tracker, synced from the phone over encrypted Wi-Fi. 1,712 automated tests. **[Try the demo](https://github.com/REralph/mimi-desktop/releases/latest)** | Kotlin · Compose Desktop · Gmail API · OAuth 2.0 |
+| **[Fourth Better](https://github.com/REralph/fourth-better)** | Android app for shift work: reads my rota from the Fourth staff app (which has no API) with an accessibility service, plans sleep and free time between shifts and rings its own work alarm. No internet permission. 90 tests. | Kotlin · Jetpack Compose · Room · Android services |
 | **[BF5 Auto Marker](https://github.com/REralph/bf5-auto-marker)** | Finds every kill in Battlefield V gameplay with computer vision and drops markers on the DaVinci Resolve timeline automatically. 197 tests. | Python · OpenCV · CustomTkinter · Resolve API |
 | **[YT Schedule Manager](https://github.com/REralph/yt-schedule-manager)** | Uploads and schedules YouTube Shorts, checks each upload arrived, keeps the queue in order and can boost the schedule automatically each day. | Python · YouTube Data API v3 · OAuth 2.0 |
 | **[Study Mode](https://github.com/REralph/study-mode)** | Firefox extension that blocks TikTok, Instagram and other distracting sites while you study, with exceptions for coursework and a password lock. Tested in a real headless Firefox. | JavaScript · Node · Python |
