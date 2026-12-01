@@ -13,14 +13,14 @@ clearly documented.
 | Project | What it does | Built with |
 |---|---|---|
 | **[Mimi desktop](https://github.com/REralph/mimi-desktop)** | Windows companion to my Android organiser app: calendar, habits, tasks, gym log and a Gmail job-application tracker, synced from the phone over encrypted Wi-Fi. 1,712 automated tests. **[Try the demo](https://github.com/REralph/mimi-desktop/releases/latest)** | Kotlin · Compose Desktop · Gmail API · OAuth 2.0 |
-| **[Mimi for Android](https://github.com/REralph/mimi-android-app)** | The phone half of Mimi: habits and streaks on a month calendar, work shifts, tasks, gym log, dream journal, skin-care and supplements planners, and the encrypted Wi-Fi link the desktop app syncs with. 836 unit tests. | Kotlin · Jetpack Compose · Room · WorkManager |
+| **[Mimi for Android](https://github.com/REralph/mimi-android-app)** | The phone half of Mimi: habits and streaks on a month calendar, work shifts, tasks, gym log, dream journal, skin-care and supplements planners, and the encrypted Wi-Fi link the desktop app syncs with. 836 unit tests. **[Download the APK](https://github.com/REralph/mimi-android-app/releases/latest)** | Kotlin · Jetpack Compose · Room · WorkManager |
 | **[Fourth Better](https://github.com/REralph/fourth-better)** | Android app for shift work: reads my rota from the Fourth staff app (which has no API) with an accessibility service, plans sleep and free time between shifts and rings its own work alarm. No internet permission. 90 tests. | Kotlin · Jetpack Compose · Room · Android services |
 | **[BF5 Auto Marker](https://github.com/REralph/bf5-auto-marker)** | Finds every kill in Battlefield V gameplay with computer vision and drops markers on the DaVinci Resolve timeline automatically. 197 tests. | Python · OpenCV · CustomTkinter · Resolve API |
 | **[YT Schedule Manager](https://github.com/REralph/yt-schedule-manager)** | Uploads and schedules YouTube Shorts, checks each upload arrived, keeps the queue in order and can boost the schedule automatically each day. | Python · YouTube Data API v3 · OAuth 2.0 |
 | **[Study Mode](https://github.com/REralph/study-mode)** | Firefox extension that blocks TikTok, Instagram and other distracting sites while you study, with exceptions for coursework and a password lock. Tested in a real headless Firefox. | JavaScript · Node · Python |
 | **[YouTube Player Tweaks](https://github.com/REralph/youtube-player-tweaks)** | Firefox extension that restyles the YouTube player and adds a Comments side panel in cinema mode. | JavaScript · CSS |
 
-The Windows apps and browser extensions have a download on their **Releases** page; every project's README has setup steps.
+Most projects have a download on their **Releases** page, Mimi for both Windows and Android; every project's README has setup steps.
 
 ## Design notes and other pages
 
